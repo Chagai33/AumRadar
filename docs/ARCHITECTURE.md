@@ -35,7 +35,7 @@
 5. `/health` מחשב ציונים; אמן אדום עם לפחות `min_releases` (ברירת מחדל 4) שחרורים נמדדים מוצע ב-`/cleanup`.
 
 ## העלאה לשרת *(זיכרון)*
-- השרת: טריגר Cloud Build ‏`rmgpgab-aumradar-europe-west1-Chagai33-AumRadar--manll` (אזור `global`) בונה אוטומטית רק מ-`fix/rate-limit-and-polling`. מכל ענף אחר מפעילים ידנית:
+- השרת: טריגר Cloud Build ‏`rmgpgab-aumradar-europe-west1-Chagai33-AumRadar--manll` (אזור `global`) בונה ומעלה את השרת אוטומטית בכל דחיפה ל-`main` (מאז 06.12.2026, נמדד; קודם `^fix/rate-limit-and-polling$`). כל דחיפה ל-`main` היא העלאה לשרת. מענף אחר מפעילים ידנית:
   `gcloud builds triggers run rmgpgab-aumradar-europe-west1-Chagai33-AumRadar--manll --branch=<branch> --project=aummusic --region=global`
 - ה-Job לא מתעדכן לבד. אחרי כל העלאה שנוגעת בסריקה:
   `IMG=$(gcloud run services describe aumradar --region=europe-west1 --format='value(spec.template.spec.containers[0].image)')`
@@ -44,4 +44,5 @@
 
 ## ענפים
 - נמדד 06.12.2026: הייצור (השרת, Job הסריקה, Netlify) רץ מ-`feat/artist-health-planning`; טריגר הבנייה האוטומטית מוגדר ל-`^fix/rate-limit-and-polling$`; ענף ברירת המחדל ב-GitHub הוא `main`; הריפו ציבורי.
-- החלטה 25: `main` הופך לזהה לענף הייצור, והבנייה של השרת ושל Netlify עוברת אליו (סבב 2). הגרסה הקודמת של `main` נשמרת ב-`main-before-2026-12-06`.
+- סבב 2 (06.12.2026, נמדד): `main` ב-GitHub = `21a0ee7`, זהה ל-`feat/artist-health-planning`; הגרסה הקודמת ב-`main-before-2026-12-06` (`651abd8`); הטריגר על `^main$`. Netlify הועבר ל-`main` על ידי בעל המוצר באותו יום.
+- חזרה אחורה: `git push --force-with-lease origin main-before-2026-12-06:main`; הטריגר חזרה ל-`^fix/rate-limit-and-polling$` (`gcloud builds triggers import` עם הענף הישן); Netlify חזרה ל-`feat/artist-health-planning`.

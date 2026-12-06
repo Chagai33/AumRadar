@@ -1,0 +1,90 @@
+{
+ "probe": "q1a",
+ "tag": "host_headless_chrome_rerun",
+ "summary": {
+  "n": 7,
+  "correct": 3,
+  "wrong": 0,
+  "empty": 3,
+  "error": 1,
+  "spotify_own": 0,
+  "avg_seconds": 20.52
+ },
+ "rows": [
+  {
+   "name": "Link+Up",
+   "handle_true": "linkup.rcds",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 12.41,
+   "links": []
+  },
+  {
+   "name": "Lit Lords",
+   "handle_true": "litlords",
+   "handle": "litlords",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 14.54,
+   "links": [
+    "https://instagram.com/litlords"
+   ]
+  },
+  {
+   "name": "Milano The Don",
+   "handle_true": "milanothedon",
+   "handle": "milanothedon",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 12.48,
+   "links": [
+    "https://facebook.com/milanothedon",
+    "https://instagram.com/milanothedon",
+    "https://twitter.com/milanothedon"
+   ]
+  },
+  {
+   "name": "Doddy Gatz",
+   "handle_true": "doddygatz",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 17.03,
+   "links": []
+  },
+  {
+   "name": "Nxtty",
+   "handle_true": "prodbynxtty",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 13.62,
+   "links": []
+  },
+  {
+   "name": "The Young Punx",
+   "handle_true": "TheYoungPunx",
+   "handle": "theyoungpunx",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 12.08,
+   "links": [
+    "https://facebook.com/TheYoungPunx",
+    "https://instagram.com/TheYoungPunx",
+    "https://tiktok.com/@theyoungpunx",
+    "https://twitter.com/TheYoungPunx",
+    "https://en.wikipedia.org/wiki/The_Young_Punx"
+   ]
+  },
+  {
+   "name": "Maison J",
+   "handle_true": "maisonj.jm",
+   "handle": null,
+   "verdict": "error",
+   "status": "error: TimeoutError Page.wait_for_selector: Timeout 60000ms exceeded.",
+   "seconds": 61.48,
+   "links": []
+  }
+ ]
+}

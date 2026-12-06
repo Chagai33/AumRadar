@@ -1,0 +1,332 @@
+{
+ "probe": "q1b_observe",
+ "tag": "host_observe_rerun",
+ "summary": {
+  "n": 10,
+  "correct": 4,
+  "wrong": 0,
+  "empty": 6,
+  "error": 0,
+  "spotify_own": 0,
+  "avg_seconds": 18.31,
+  "hashes_seen": [
+   "eafb1620d783ece118e72fbfede2b0064483e029d3c1aafafa1c2de0e25a89e7"
+  ],
+  "token_lifetime_s_stated": [
+   2900,
+   2929,
+   2961
+  ],
+  "token_anonymous_all": true,
+  "token_url_params": [
+   "productType",
+   "reason",
+   "totp",
+   "totpServer",
+   "totpVer"
+  ],
+  "header_names": [
+   ":authority",
+   ":method",
+   ":path",
+   ":scheme",
+   "accept",
+   "accept-encoding",
+   "accept-language",
+   "app-platform",
+   "authorization",
+   "client-token",
+   "content-length",
+   "content-type",
+   "origin",
+   "priority",
+   "referer",
+   "sec-ch-ua",
+   "sec-ch-ua-mobile",
+   "sec-ch-ua-platform",
+   "sec-fetch-dest",
+   "sec-fetch-mode",
+   "sec-fetch-site",
+   "spotify-app-version",
+   "user-agent"
+  ],
+  "http_status_counts": {
+   "token": {
+    "200": 10
+   },
+   "clienttoken": {
+    "200": 10
+   },
+   "pathfinder": {
+    "200": 20
+   }
+  },
+  "link_kinds_seen": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "TIKTOK",
+   "TWITTER",
+   "WIKIPEDIA"
+  ]
+ },
+ "rows": [
+  {
+   "name": "Nxtty",
+   "handle_true": "prodbynxtty",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 11.0,
+   "links": [],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "WESTPHAL",
+   "handle_true": "jaywestfilms",
+   "handle": "jaywestfilms",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 11.62,
+   "links": [
+    [
+     "FACEBOOK",
+     "https://facebook.com/jaywestfilms"
+    ],
+    [
+     "INSTAGRAM",
+     "https://instagram.com/jaywestfilms"
+    ],
+    [
+     "TWITTER",
+     "https://twitter.com/jaywestfilms"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "The Young Punx",
+   "handle_true": "TheYoungPunx",
+   "handle": "theyoungpunx",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 10.96,
+   "links": [
+    [
+     "FACEBOOK",
+     "https://facebook.com/TheYoungPunx"
+    ],
+    [
+     "INSTAGRAM",
+     "https://instagram.com/TheYoungPunx"
+    ],
+    [
+     "TIKTOK",
+     "https://tiktok.com/@theyoungpunx"
+    ],
+    [
+     "TWITTER",
+     "https://twitter.com/TheYoungPunx"
+    ],
+    [
+     "WIKIPEDIA",
+     "https://en.wikipedia.org/wiki/The_Young_Punx"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Maison J",
+   "handle_true": "maisonj.jm",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 9.52,
+   "links": [],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Resco (US)",
+   "handle_true": "djresco",
+   "handle": "djresco",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 11.1,
+   "links": [
+    [
+     "INSTAGRAM",
+     "https://instagram.com/djresco"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Sohail",
+   "handle_true": "mcmandiz",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 11.71,
+   "links": [],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Max Vitelli",
+   "handle_true": "maxvitelli_",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 84.48,
+   "links": [],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Tomkat",
+   "handle_true": "tomkat_band",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 11.55,
+   "links": [],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Sihk",
+   "handle_true": "sihksihk",
+   "handle": "sihksihk",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 11.26,
+   "links": [
+    [
+     "INSTAGRAM",
+     "https://instagram.com/sihksihk"
+    ],
+    [
+     "TWITTER",
+     "https://twitter.com/sihksihk"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Jourdy Cox",
+   "handle_true": "jourdycox",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 9.89,
+   "links": [],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  }
+ ]
+}

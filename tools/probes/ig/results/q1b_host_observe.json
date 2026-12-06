@@ -1,0 +1,761 @@
+{
+ "probe": "q1b_observe",
+ "tag": "host_observe",
+ "summary": {
+  "n": 30,
+  "correct": 14,
+  "wrong": 1,
+  "empty": 5,
+  "error": 10,
+  "spotify_own": 0,
+  "avg_seconds": 32.31,
+  "hashes_seen": [
+   "eafb1620d783ece118e72fbfede2b0064483e029d3c1aafafa1c2de0e25a89e7"
+  ],
+  "token_lifetime_s_stated": [
+   3026,
+   3093,
+   3114
+  ],
+  "token_anonymous_all": true,
+  "token_url_params": [
+   "productType",
+   "reason",
+   "totp",
+   "totpServer",
+   "totpVer"
+  ],
+  "header_names": [
+   ":authority",
+   ":method",
+   ":path",
+   ":scheme",
+   "accept",
+   "accept-encoding",
+   "accept-language",
+   "app-platform",
+   "authorization",
+   "client-token",
+   "content-length",
+   "content-type",
+   "origin",
+   "priority",
+   "referer",
+   "sec-ch-ua",
+   "sec-ch-ua-mobile",
+   "sec-ch-ua-platform",
+   "sec-fetch-dest",
+   "sec-fetch-mode",
+   "sec-fetch-site",
+   "spotify-app-version",
+   "user-agent"
+  ],
+  "http_status_counts": {
+   "token": {
+    "200": 20
+   },
+   "clienttoken": {
+    "200": 20
+   },
+   "pathfinder": {
+    "200": 41
+   }
+  },
+  "link_kinds_seen": [
+   "FACEBOOK",
+   "INSTAGRAM",
+   "TWITTER",
+   "WIKIPEDIA"
+  ]
+ },
+ "rows": [
+  {
+   "name": "Alma Zohar",
+   "handle_true": "almat_zohar",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 11.4,
+   "links": [],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Ollie Danon",
+   "handle_true": "ollie.danon",
+   "handle": "ollie.danon",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 10.22,
+   "links": [
+    [
+     "FACEBOOK",
+     "https://facebook.com/ollieofficialpage/"
+    ],
+    [
+     "INSTAGRAM",
+     "https://instagram.com/ollie.danon/"
+    ],
+    [
+     "WIKIPEDIA",
+     "https://he.wikipedia.org/wiki/%D7%90%D7%95%D7%9C%D7%99_%D7%93%D7%A0%D7%95%D7%9F"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "PA'AM",
+   "handle_true": "paam.music.official",
+   "handle": "paam.music.official",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 10.6,
+   "links": [
+    [
+     "INSTAGRAM",
+     "https://instagram.com/paam.music.official?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Austin Grimm",
+   "handle_true": "austingrimmm",
+   "handle": "austingrimmm",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 10.08,
+   "links": [
+    [
+     "FACEBOOK",
+     "https://facebook.com/austingrimmsmith"
+    ],
+    [
+     "INSTAGRAM",
+     "https://instagram.com/austingrimmm"
+    ],
+    [
+     "TWITTER",
+     "https://twitter.com/austingrimmmm"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Them Gold Souls",
+   "handle_true": "demusicplaylists",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 10.8,
+   "links": [],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "JPson",
+   "handle_true": "jpsonmusic",
+   "handle": "jpsonmusic",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 9.92,
+   "links": [
+    [
+     "FACEBOOK",
+     "https://facebook.com/JPSonmusic"
+    ],
+    [
+     "INSTAGRAM",
+     "https://instagram.com/jpsonmusic"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Lime Cordiale",
+   "handle_true": "limecordiale",
+   "handle": "limecordiale",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 10.98,
+   "links": [
+    [
+     "FACEBOOK",
+     "https://facebook.com/limecordiale"
+    ],
+    [
+     "INSTAGRAM",
+     "https://instagram.com/limecordiale"
+    ],
+    [
+     "TWITTER",
+     "https://twitter.com/limecordiale"
+    ],
+    [
+     "WIKIPEDIA",
+     "https://en.wikipedia.org/wiki/Lime_Cordiale"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Charlie P",
+   "handle_true": "charliepreggae",
+   "handle": "charliepreggae",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 10.11,
+   "links": [
+    [
+     "FACEBOOK",
+     "https://facebook.com/charliepreggae"
+    ],
+    [
+     "INSTAGRAM",
+     "https://instagram.com/charliepreggae"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "O.B.F",
+   "handle_true": "obfsoundsystem",
+   "handle": "obfsoundsystem",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 11.43,
+   "links": [
+    [
+     "FACEBOOK",
+     "https://facebook.com/OBFSOUNDSYSTEM"
+    ],
+    [
+     "INSTAGRAM",
+     "https://instagram.com/obfsoundsystem"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Young T",
+   "handle_true": "youngtandbugsey",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 10.34,
+   "links": [],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Young T & Bugsey",
+   "handle_true": "youngtandbugsey",
+   "handle": "youngtandbugsey",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 10.83,
+   "links": [
+    [
+     "FACEBOOK",
+     "https://facebook.com/youngtandbugsey"
+    ],
+    [
+     "INSTAGRAM",
+     "https://instagram.com/youngtandbugsey"
+    ],
+    [
+     "TWITTER",
+     "https://twitter.com/YoungTandBugsey"
+    ],
+    [
+     "WIKIPEDIA",
+     "https://en.wikipedia.org/wiki/Young_T_%26_Bugsey"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Milli Smoke",
+   "handle_true": "millismoke",
+   "handle": "millismoke",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 9.61,
+   "links": [
+    [
+     "INSTAGRAM",
+     "https://instagram.com/millismoke/"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Mello Will",
+   "handle_true": "iammellowill",
+   "handle": "iammellowill",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 10.72,
+   "links": [
+    [
+     "FACEBOOK",
+     "https://facebook.com/people/Mello-Will/61561529457966/?mibextid=wwXIfr&rdid=7dCUzX6CiMp2znoF&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F17j1g7UnfJ%2F%3Fmibextid%3DwwXIfr"
+    ],
+    [
+     "INSTAGRAM",
+     "https://instagram.com/iammellowill"
+    ],
+    [
+     "TWITTER",
+     "https://twitter.com/iammellowill"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "LaRussell",
+   "handle_true": "larussell",
+   "handle": "larusell",
+   "verdict": "wrong",
+   "status": "ok",
+   "seconds": 8.86,
+   "links": [
+    [
+     "INSTAGRAM",
+     "https://instagram.com/larusell"
+    ],
+    [
+     "TWITTER",
+     "https://twitter.com/LaRussellGC"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Dee-1",
+   "handle_true": "dee1music",
+   "handle": "dee1music",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 10.17,
+   "links": [
+    [
+     "FACEBOOK",
+     "https://facebook.com/dee1music"
+    ],
+    [
+     "INSTAGRAM",
+     "https://instagram.com/dee1music"
+    ],
+    [
+     "TWITTER",
+     "https://twitter.com/dee1music"
+    ],
+    [
+     "WIKIPEDIA",
+     "https://en.wikipedia.org/wiki/Dee-1"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Link+Up",
+   "handle_true": "linkup.rcds",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 11.69,
+   "links": [],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Lit Lords",
+   "handle_true": "litlords",
+   "handle": "litlords",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 11.65,
+   "links": [
+    [
+     "INSTAGRAM",
+     "https://instagram.com/litlords"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Milano The Don",
+   "handle_true": "milanothedon",
+   "handle": "milanothedon",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 48.23,
+   "links": [
+    [
+     "FACEBOOK",
+     "https://facebook.com/milanothedon"
+    ],
+    [
+     "INSTAGRAM",
+     "https://instagram.com/milanothedon"
+    ],
+    [
+     "TWITTER",
+     "https://twitter.com/milanothedon"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Doddy Gatz",
+   "handle_true": "doddygatz",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 61.75,
+   "links": [],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Nxtty",
+   "handle_true": "prodbynxtty",
+   "handle": null,
+   "verdict": "error",
+   "status": "no_queryArtistOverview_in_60s",
+   "seconds": 62.7,
+   "links": null,
+   "http": {}
+  },
+  {
+   "name": "WESTPHAL",
+   "handle_true": "jaywestfilms",
+   "handle": null,
+   "verdict": "error",
+   "status": "no_queryArtistOverview_in_60s",
+   "seconds": 62.83,
+   "links": null,
+   "http": {}
+  },
+  {
+   "name": "The Young Punx",
+   "handle_true": "TheYoungPunx",
+   "handle": null,
+   "verdict": "error",
+   "status": "no_queryArtistOverview_in_60s",
+   "seconds": 61.8,
+   "links": null,
+   "http": {}
+  },
+  {
+   "name": "Maison J",
+   "handle_true": "maisonj.jm",
+   "handle": null,
+   "verdict": "error",
+   "status": "no_queryArtistOverview_in_60s",
+   "seconds": 62.65,
+   "links": null,
+   "http": {}
+  },
+  {
+   "name": "Resco (US)",
+   "handle_true": "djresco",
+   "handle": null,
+   "verdict": "error",
+   "status": "no_queryArtistOverview_in_60s",
+   "seconds": 62.77,
+   "links": null,
+   "http": {}
+  },
+  {
+   "name": "Sohail",
+   "handle_true": "mcmandiz",
+   "handle": null,
+   "verdict": "error",
+   "status": "no_queryArtistOverview_in_60s",
+   "seconds": 61.89,
+   "links": null,
+   "http": {}
+  },
+  {
+   "name": "Max Vitelli",
+   "handle_true": "maxvitelli_",
+   "handle": null,
+   "verdict": "error",
+   "status": "no_queryArtistOverview_in_60s",
+   "seconds": 60.87,
+   "links": null,
+   "http": {}
+  },
+  {
+   "name": "CAMELPHAT",
+   "handle_true": "camelphatmusic",
+   "handle": "camelphatmusic",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 53.99,
+   "links": [
+    [
+     "FACEBOOK",
+     "https://facebook.com/Camelphat"
+    ],
+    [
+     "INSTAGRAM",
+     "https://instagram.com/Camelphatmusic"
+    ],
+    [
+     "TWITTER",
+     "https://twitter.com/Camelphat"
+    ]
+   ],
+   "http": {
+    "token": [
+     200
+    ],
+    "clienttoken": [
+     200
+    ],
+    "pathfinder": [
+     200,
+     200
+    ]
+   }
+  },
+  {
+   "name": "Tomkat",
+   "handle_true": "tomkat_band",
+   "handle": null,
+   "verdict": "error",
+   "status": "no_queryArtistOverview_in_60s",
+   "seconds": 63.53,
+   "links": null,
+   "http": {}
+  },
+  {
+   "name": "Sihk",
+   "handle_true": "sihksihk",
+   "handle": null,
+   "verdict": "error",
+   "status": "no_queryArtistOverview_in_60s",
+   "seconds": 63.71,
+   "links": null,
+   "http": {}
+  },
+  {
+   "name": "Jourdy Cox",
+   "handle_true": "jourdycox",
+   "handle": null,
+   "verdict": "error",
+   "status": "no_queryArtistOverview_in_60s",
+   "seconds": 63.08,
+   "links": null,
+   "http": {}
+  }
+ ]
+}

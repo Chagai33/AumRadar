@@ -1,0 +1,372 @@
+{
+ "probe": "q1a",
+ "tag": "host_headless_chrome",
+ "summary": {
+  "n": 30,
+  "correct": 15,
+  "wrong": 1,
+  "empty": 7,
+  "error": 7,
+  "spotify_own": 0,
+  "avg_seconds": 29.29
+ },
+ "rows": [
+  {
+   "name": "Alma Zohar",
+   "handle_true": "almat_zohar",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 12.77,
+   "links": []
+  },
+  {
+   "name": "Ollie Danon",
+   "handle_true": "ollie.danon",
+   "handle": "ollie.danon",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 11.58,
+   "links": [
+    "https://facebook.com/ollieofficialpage/",
+    "https://instagram.com/ollie.danon/",
+    "https://he.wikipedia.org/wiki/%D7%90%D7%95%D7%9C%D7%99_%D7%93%D7%A0%D7%95%D7%9F"
+   ]
+  },
+  {
+   "name": "PA'AM",
+   "handle_true": "paam.music.official",
+   "handle": "paam.music.official",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 12.76,
+   "links": [
+    "https://instagram.com/paam.music.official?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+   ]
+  },
+  {
+   "name": "Austin Grimm",
+   "handle_true": "austingrimmm",
+   "handle": "austingrimmm",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 16.05,
+   "links": [
+    "https://facebook.com/austingrimmsmith",
+    "https://instagram.com/austingrimmm",
+    "https://twitter.com/austingrimmmm",
+    "https://open.spotify.com/artist/1VwKVrXR8qGm0bDTr81e5A",
+    "https://open.spotify.com/artist/6uSKeCyQEhvPC2NODgiqFE",
+    "https://open.spotify.com/artist/5SXEylV07TC57eanSxxg4R",
+    "https://open.spotify.com/artist/2WjvvwAX0mdWwq3aFuUdtc",
+    "https://open.spotify.com/artist/6MxlVTY6PmY8Nyn16fvxtb",
+    "https://open.spotify.com/artist/2MrqCKzxfyDA2mqfNWEXKy",
+    "https://open.spotify.com/artist/2bBTnfGpjGCTRozyAodDa3",
+    "https://open.spotify.com/artist/6nlxcJwoRgruZzDaNLxyjh",
+    "https://open.spotify.com/artist/4W8S4RdrwDIcIaAZ7W6Ahs",
+    "https://open.spotify.com/artist/71GpODupq5vjwvwXF06Vqz",
+    "https://open.spotify.com/track/2Db0ow0wcSysTjwpj3h1CR"
+   ]
+  },
+  {
+   "name": "Them Gold Souls",
+   "handle_true": "demusicplaylists",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 13.09,
+   "links": []
+  },
+  {
+   "name": "JPson",
+   "handle_true": "jpsonmusic",
+   "handle": "jpsonmusic",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 12.54,
+   "links": [
+    "https://facebook.com/JPSonmusic",
+    "https://instagram.com/jpsonmusic"
+   ]
+  },
+  {
+   "name": "Lime Cordiale",
+   "handle_true": "limecordiale",
+   "handle": "limecordiale",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 14.85,
+   "links": [
+    "https://facebook.com/limecordiale",
+    "https://instagram.com/limecordiale",
+    "https://twitter.com/limecordiale",
+    "https://en.wikipedia.org/wiki/Lime_Cordiale"
+   ]
+  },
+  {
+   "name": "Charlie P",
+   "handle_true": "charliepreggae",
+   "handle": "charliepreggae",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 14.25,
+   "links": [
+    "https://facebook.com/charliepreggae",
+    "https://instagram.com/charliepreggae",
+    "https://open.spotify.com/artist/3i7qbfED9TI2Krbn95WWEg",
+    "https://open.spotify.com/artist/2qUfyLUGgzdl230mYZsu82",
+    "https://open.spotify.com/artist/0Ism1B2cF9NxpXAwdUCkxK",
+    "https://open.spotify.com/artist/604A4NoZD6dhL4VPfv2wB5",
+    "https://open.spotify.com/track/3cmFLHeBqWTtFczahCClRq",
+    "https://open.spotify.com/track/0rBDWHhsfUtPdEt8YhzHuW",
+    "https://open.spotify.com/album/7FeZtGVsIdegyqe58Ox6mi"
+   ]
+  },
+  {
+   "name": "O.B.F",
+   "handle_true": "obfsoundsystem",
+   "handle": "obfsoundsystem",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 15.57,
+   "links": [
+    "https://facebook.com/OBFSOUNDSYSTEM",
+    "https://instagram.com/obfsoundsystem",
+    "https://open.spotify.com/artist/5rgdw8NVhnxWL8Poo6HsiX",
+    "https://open.spotify.com/artist/4VqHq2AKycABRwXxTGVHSG",
+    "https://open.spotify.com/artist/7GIl95Mqt4DmPOiVghXffy",
+    "https://open.spotify.com/artist/3iL52u3kr14P6cTpB0VuEs",
+    "https://open.spotify.com/artist/3HWDXrMIv9K5CbMmnATLmM",
+    "https://open.spotify.com/artist/3WngJ3HES1rfV16pNV4rQ4",
+    "https://open.spotify.com/album/4trhwImUzbl0xmMG69SqcN",
+    "https://open.spotify.com/album/51IRea92KxdOogF4ud1wnA",
+    "https://open.spotify.com/artist/3HWDXrMIv9K5CbMmnATLmM",
+    "https://open.spotify.com/album/5J0hxxdqNaOWjVyAb8JolC",
+    "https://open.spotify.com/album/2EcRAEV5ffnKOSvT7aBLRN",
+    "https://open.spotify.com/album/5pa3KhxCXVrPpIuQY9jKB2",
+    "https://open.spotify.com/artist/0wDFiWgPfBeW7x5kVPBYTW"
+   ]
+  },
+  {
+   "name": "Young T",
+   "handle_true": "youngtandbugsey",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 12.75,
+   "links": []
+  },
+  {
+   "name": "Young T & Bugsey",
+   "handle_true": "youngtandbugsey",
+   "handle": "youngtandbugsey",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 13.15,
+   "links": [
+    "https://facebook.com/youngtandbugsey",
+    "https://instagram.com/youngtandbugsey",
+    "https://twitter.com/YoungTandBugsey",
+    "https://en.wikipedia.org/wiki/Young_T_%26_Bugsey"
+   ]
+  },
+  {
+   "name": "Milli Smoke",
+   "handle_true": "millismoke",
+   "handle": "millismoke",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 13.07,
+   "links": [
+    "https://instagram.com/millismoke/"
+   ]
+  },
+  {
+   "name": "Mello Will",
+   "handle_true": "iammellowill",
+   "handle": "iammellowill",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 12.76,
+   "links": [
+    "https://facebook.com/people/Mello-Will/61561529457966/?mibextid=wwXIfr&rdid=7dCUzX6CiMp2znoF&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F17j1g7UnfJ%2F%3Fmibextid%3DwwXIfr",
+    "https://instagram.com/iammellowill",
+    "https://twitter.com/iammellowill"
+   ]
+  },
+  {
+   "name": "LaRussell",
+   "handle_true": "larussell",
+   "handle": "larusell",
+   "verdict": "wrong",
+   "status": "ok",
+   "seconds": 13.44,
+   "links": [
+    "https://instagram.com/larusell",
+    "https://twitter.com/LaRussellGC"
+   ]
+  },
+  {
+   "name": "Dee-1",
+   "handle_true": "dee1music",
+   "handle": "dee1music",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 38.96,
+   "links": [
+    "https://facebook.com/dee1music",
+    "https://instagram.com/dee1music",
+    "https://twitter.com/dee1music",
+    "https://en.wikipedia.org/wiki/Dee-1"
+   ]
+  },
+  {
+   "name": "Link+Up",
+   "handle_true": "linkup.rcds",
+   "handle": null,
+   "verdict": "error",
+   "status": "error: TimeoutError Page.wait_for_selector: Timeout 60000ms exceeded.",
+   "seconds": 61.09,
+   "links": []
+  },
+  {
+   "name": "Lit Lords",
+   "handle_true": "litlords",
+   "handle": null,
+   "verdict": "error",
+   "status": "error: TimeoutError Page.wait_for_selector: Timeout 60000ms exceeded.",
+   "seconds": 63.61,
+   "links": []
+  },
+  {
+   "name": "Milano The Don",
+   "handle_true": "milanothedon",
+   "handle": null,
+   "verdict": "error",
+   "status": "error: TimeoutError Page.wait_for_selector: Timeout 60000ms exceeded.",
+   "seconds": 62.31,
+   "links": []
+  },
+  {
+   "name": "Doddy Gatz",
+   "handle_true": "doddygatz",
+   "handle": null,
+   "verdict": "error",
+   "status": "error: TimeoutError Page.wait_for_selector: Timeout 60000ms exceeded.",
+   "seconds": 62.1,
+   "links": []
+  },
+  {
+   "name": "Nxtty",
+   "handle_true": "prodbynxtty",
+   "handle": null,
+   "verdict": "error",
+   "status": "error: TimeoutError Page.wait_for_selector: Timeout 60000ms exceeded.",
+   "seconds": 62.85,
+   "links": []
+  },
+  {
+   "name": "WESTPHAL",
+   "handle_true": "jaywestfilms",
+   "handle": "jaywestfilms",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 62.66,
+   "links": [
+    "https://facebook.com/jaywestfilms",
+    "https://instagram.com/jaywestfilms",
+    "https://twitter.com/jaywestfilms"
+   ]
+  },
+  {
+   "name": "The Young Punx",
+   "handle_true": "TheYoungPunx",
+   "handle": null,
+   "verdict": "error",
+   "status": "error: TimeoutError Page.wait_for_selector: Timeout 60000ms exceeded.",
+   "seconds": 61.06,
+   "links": []
+  },
+  {
+   "name": "Maison J",
+   "handle_true": "maisonj.jm",
+   "handle": null,
+   "verdict": "error",
+   "status": "error: TimeoutError Page.wait_for_selector: Timeout 60000ms exceeded.",
+   "seconds": 74.61,
+   "links": []
+  },
+  {
+   "name": "Resco (US)",
+   "handle_true": "djresco",
+   "handle": "djresco",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 15.27,
+   "links": [
+    "https://instagram.com/djresco"
+   ]
+  },
+  {
+   "name": "Sohail",
+   "handle_true": "mcmandiz",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 24.45,
+   "links": []
+  },
+  {
+   "name": "Max Vitelli",
+   "handle_true": "maxvitelli_",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 14.86,
+   "links": []
+  },
+  {
+   "name": "CAMELPHAT",
+   "handle_true": "camelphatmusic",
+   "handle": "camelphatmusic",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 14.85,
+   "links": [
+    "https://facebook.com/Camelphat",
+    "https://instagram.com/Camelphatmusic",
+    "https://twitter.com/Camelphat"
+   ]
+  },
+  {
+   "name": "Tomkat",
+   "handle_true": "tomkat_band",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 35.82,
+   "links": []
+  },
+  {
+   "name": "Sihk",
+   "handle_true": "sihksihk",
+   "handle": "sihksihk",
+   "verdict": "correct",
+   "status": "ok",
+   "seconds": 20.86,
+   "links": [
+    "https://instagram.com/sihksihk",
+    "https://twitter.com/sihksihk"
+   ]
+  },
+  {
+   "name": "Jourdy Cox",
+   "handle_true": "jourdycox",
+   "handle": null,
+   "verdict": "empty",
+   "status": "ok",
+   "seconds": 14.77,
+   "links": []
+  }
+ ]
+}

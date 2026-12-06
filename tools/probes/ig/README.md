@@ -1,6 +1,6 @@
 # ig-probe: measurements for the weekly Instagram post (round `ig-probe`, 06.12.2026)
 
-Measurement scripts only. No product code. No accounts, no tokens, no secrets. Round record: `docs/planning/2026-12-06-ig-probe.md`.
+Measurement scripts only. No product code. No accounts, no tokens, no secrets. Round record: `docs/planning/archive/2026-12-06-ig-probe.md`.
 
 ## One-time setup (inside this folder)
 ```
